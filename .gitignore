@@ -1,0 +1,184 @@
+# 🐍 Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# � Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 🔐 Entorno Virtual
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv                  # uv crea .venv por defecto
+.env
+.env.local
+.env.*.local
+
+# 🗄️ Base de Datos
+*.db
+*.sqlite
+*.sqlite3
+estudiantes.db
+
+# 📝 IDE y Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.AppleDouble
+.LSOverride
+*.sublime-project
+*.sublime-workspace
+.project
+.pydevproject
+.settings/
+*.iml
+.Rhistory
+
+# 📊 Logs
+*.log
+logs/
+*.log.*
+
+# 🧪 Testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.hypothesis/
+
+# 📦 Dependencias (si las copias manualmente)
+lib64/
+local/
+
+# 🔧 Herramientas
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# 🎯 Archivos del Sistema
+Thumbs.db
+.DS_Store
+.prettierignore
+
+# 📂 Temporales
+tmp/
+temp/
+*.tmp
+*~
+
+# 🚀 Compilados de FastAPI/Uvicorn
+.uvicorn_cache/
+
+# 📌 NOTA: uv.lock SÍ SE COMMITEA
+# NO agregar uv.lock a .gitignore - es importante para reproducibilidad
+
+
+# 🗄️ Base de Datos
+*.db
+*.sqlite
+*.sqlite3
+estudiantes.db
+
+# 📝 IDE y Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.AppleDouble
+.LSOverride
+*.sublime-project
+*.sublime-workspace
+.project
+.pydevproject
+.settings/
+*.iml
+.Rhistory
+
+# 📊 Logs
+*.log
+logs/
+*.log.*
+
+# 🧪 Testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.hypothesis/
+
+# 📦 Dependencias (si las copias manualmente)
+lib64/
+local/
+
+# 🔧 Herramientas
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# 🎯 Archivos del Sistema
+Thumbs.db
+.DS_Store
+.prettierignore
+
+# 📂 Temporales
+tmp/
+temp/
+*.tmp
+*~
+
+# 🚀 Compilados de FastAPI/Uvicorn
+.uvicorn_cache/

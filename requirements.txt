@@ -1,0 +1,21 @@
+# 📋 Dependencias del Proyecto (Alternativa a pyproject.toml)
+#
+# NOTA: Este proyecto usa pyproject.toml + uv como estándar moderno.
+# Este archivo se proporciona como alternativa para quienes
+# prefieran usar `pip` en lugar de `uv`.
+#
+# OPCIONES:
+#
+# Opción A: Con uv (Recomendado) ⚡
+#   $ pip install uv
+#   $ uv sync
+#
+# Opción B: Con pip (Tradicional)
+#   $ pip install -r requirements.txt
+#
+# Leer: docs/UV.md para entender uv vs pip
+
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+sqlalchemy==2.0.23
+pydantic==2.5.0
